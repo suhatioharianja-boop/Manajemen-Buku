@@ -1,0 +1,137 @@
+[
+  {
+    "id": "B001",
+    "judul": "Laskar Pelangi",
+    "penulis": "Andrea Hirata",
+    "kategori": "Novel",
+    "tahun": 2005,
+    "harga": 85000,
+    "stok": 12
+  },
+  {
+    "id": "B002",
+    "judul": "Bumi Manusia",
+    "penulis": "Pramoedya Ananta Toer",
+    "kategori": "Novel",
+    "tahun": 1980,
+    "harga": 110000,
+    "stok": 8
+  },
+  {
+    "id": "B003",
+    "judul": "Atomic Habits",
+    "penulis": "James Clear",
+    "kategori": "Pengembangan Diri",
+    "tahun": 2018,
+    "harga": 99000,
+    "stok": 15
+  },
+  {
+    "id": "B004",
+    "judul": "Filosofi Teras",
+    "penulis": "Henry Manampiring",
+    "kategori": "Pengembangan Diri",
+    "tahun": 2018,
+    "harga": 98000,
+    "stok": 10
+  },
+  {
+    "id": "B005",
+    "judul": "Sapiens",
+    "penulis": "Yuval Noah Harari",
+    "kategori": "Sejarah",
+    "tahun": 2011,
+    "harga": 135000,
+    "stok": 6
+  },
+  {
+    "id": "B006",
+    "judul": "Clean Code",
+    "penulis": "Robert C. Martin",
+    "kategori": "Teknologi",
+    "tahun": 2008,
+    "harga": 450000,
+    "stok": 4
+  },
+  {
+    "id": "B007",
+    "judul": "Harry Potter and the Philosopher's Stone",
+    "penulis": "J.K. Rowling",
+    "kategori": "Fantasi",
+    "tahun": 1997,
+    "harga": 120000,
+    "stok": 9
+  },
+  {
+    "id": "B008",
+    "judul": "Negeri 5 Menara",
+    "penulis": "Ahmad Fuadi",
+    "kategori": "Novel",
+    "tahun": 2009,
+    "harga": 79000,
+    "stok": 11
+  },
+  {
+    "id": "B009",
+    "judul": "Dilan 1990",
+    "penulis": "Pidi Baiq",
+    "kategori": "Novel",
+    "tahun": 2014,
+    "harga": 69000,
+    "stok": 14
+  },
+  {
+    "id": "B010",
+    "judul": "Laut Bercerita",
+    "penulis": "Leila S. Chudori",
+    "kategori": "Novel",
+    "tahun": 2017,
+    "harga": 105000,
+    "stok": 7
+  },
+  {
+    "id": "B011",
+    "judul": "The Pragmatic Programmer",
+    "penulis": "Andrew Hunt",
+    "kategori": "Teknologi",
+    "tahun": 1999,
+    "harga": 420000,
+    "stok": 3
+  },
+  {
+    "id": "B012",
+    "judul": "Rich Dad Poor Dad",
+    "penulis": "Robert T. Kiyosaki",
+    "kategori": "Bisnis",
+    "tahun": 1997,
+    "harga": 95000,
+    "stok": 13
+  },
+  {
+    "id": "B013",
+    "judul": "Thinking, Fast and Slow",
+    "penulis": "Daniel Kahneman",
+    "kategori": "Psikologi",
+    "tahun": 2011,
+    "harga": 140000,
+    "stok": 5
+  },
+  {
+    "id": "B014",
+    "judul": "Python Crash Course",
+    "penulis": "Eric Matthes",
+    "kategori": "Teknologi",
+    "tahun": 2015,
+    "harga": 380000,
+    "stok": 6
+  },
+  {
+    "id": "B015",
+    "judul": "Pulang",
+    "penulis": "Tere Liye",
+    "kategori": "Novel",
+    "tahun": 2015,
+    "harga": 89000,
+    "stok": 10
+  }
+]
